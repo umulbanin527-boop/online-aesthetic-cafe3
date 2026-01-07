@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banin's Cafe - Aesthetic Coffee & Pastries</title>
+    <!-- CSS Link (This is how HTML and CSS are linked!) -->
+    <link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" href="online cafe.css">
+</head>
+
+<body>
+
+    <!-- Header & Navigation (Linked to all 10 pages) -->
+    <header class="header">
+        <a href="index.html" class="logo">Banin's Cafe</a>
+        <nav class="nav">
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="page2.html">Menu</a></li>
+                <li><a href="page3.html">Order Online</a></li>
+                <li><a href="page4.html">About Us</a></li>
+                <li><a href="page5.html">Locations & Hours</a></li>
+                <li><a href="page6.html">Gallery</a></li>
+                <li><a href="page7.html">Catering</a></li>
+                <li><a href="page8.html">Careers</a></li>
+                <li><a href="page9.html">Gift Cards</a></li>
+                <li><a href="page10.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home Page Hero Section -->
+        <section class="hero hero-bg-chai">
+            <div class="hero-content">
+                <h1 class="hero-title">Savor the Moment ☕</h1>
+                <p class="hero-message" id="welcome-message">
+                    Welcome to Banin's, where every cup is a masterpiece and every bite is a perfect escape.
+                </p>
+                <!-- Call to Action Buttons -->
+                <div class="hero-buttons">
+                    <a href="page2.html" class="button">Explore Our Menu</a>
+                    <a href="page3.html" class="button button-secondary">Order Now</a>
+                    <button id="js-trigger-button" class="button button-secondary js-trigger-btn" onclick="changeWelcomeMessage()">
+                        ✨ Reveal Special Offer
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Section -->
+        <section class="section text-center">
+            <div class="container">
+                <h2 class="section-heading-large">✨ Our Featured Offerings</h2>
+                <p class="section-description">Curated for the connoisseur, designed for delight.</p>
+
+                <div class="featured-grid">
+                    <div class="feature-item">
+                        <img src="public/lassi.jpg"
+                            alt="Signature Latte">
+                        <h3>☕ Signature Latte</h3>
+                        <p>Our famous blend of espresso, steamed milk, and a hint of caramel. Crafted to perfection by our expert baristas.</p>
+                        <a href="page2.html" class="button button-outline">View Menu</a>
+                    </div>
+                    <div class="feature-item">
+                        <img src="public/samosa.jpg"
+                            alt="Artisan Croissant">
+                        <h3>🥐 Artisan Pastries</h3>
+                        <p>Flaky, buttery croissants and pastries baked fresh every morning. A perfect pairing with your favorite coffee.</p>
+                        <a href="page2.html" class="button button-outline">View Menu</a>
+                    </div>
+                    <div class="feature-item">
+                        <img src="public/ch biryani.jpg"
+                            alt="Cozy Reading Nook">
+                        <h3>🪴 Our Cozy Spaces</h3>
+                        <p>Find your new favorite spot to work, read, or relax in comfort. Aesthetic vibes guaranteed at all our locations.</p>
+                        <a href="page5.html" class="button button-outline">Find a Location</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats-section">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">1000+</div>
+                    <div class="stat-label">Happy Customers</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Menu Items</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">3</div>
+                    <div class="stat-label">Cozy Locations</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">5★</div>
+                    <div class="stat-label">Average Rating</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section class="why-choose-section">
+            <div class="container text-center">
+                <h2 class="section-heading-large">Why Choose Banin's Cafe?</h2>
+                <p class="section-description-medium">
+                    We're not just a cafe—we're a destination for coffee lovers, remote workers, and anyone seeking a beautiful space.
+                </p>
+
+                <div class="why-choose-grid">
+                    <div class="why-choose-item">
+                        <div class="why-choose-icon">☕</div>
+                        <h3>Premium Quality</h3>
+                        <p>We source only the finest ethically-sourced coffee beans and use fresh, high-quality ingredients in everything we make.</p>
+                    </div>
+                    <div class="why-choose-item">
+                        <div class="why-choose-icon">🎨</div>
+                        <h3>Aesthetic Vibes</h3>
+                        <p>Every detail is carefully curated to create an Instagram-worthy experience. Beauty meets comfort in all our spaces.</p>
+                    </div>
+                    <div class="why-choose-item">
+                        <div class="why-choose-icon">🤝</div>
+                        <h3>Community Focus</h3>
+                        <p>We're more than a cafe—we're a gathering place for creatives, students, and professionals to connect and thrive.</p>
+                    </div>
+                    <div class="why-choose-item">
+                        <div class="why-choose-icon">🌱</div>
+                        <h3>Sustainability</h3>
+                        <p>Committed to eco-friendly practices, from compostable cups to supporting local suppliers and reducing waste.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials-section">
+            <div class="container text-center">
+                <h2 class="section-heading-large">What Our Customers Say</h2>
+                <p class="section-description-medium">
+                    Don't just take our word for it—hear from our amazing community!
+                </p>
+
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote">
+                            The Rosewater Cloud Latte is absolutely divine! The ambiance is perfect for getting work done, and the staff is always so friendly. This is my go-to spot every morning.
+                        </div>
+                        <div class="testimonial-author">Sarah Mitchell</div>
+                        <div class="testimonial-role">Freelance Designer</div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote">
+                            Best cafe in town, hands down. The pastries are always fresh, the coffee is top-notch, and the aesthetic is *chef's kiss*. I bring all my clients here for meetings!
+                        </div>
+                        <div class="testimonial-author">James Rodriguez</div>
+                        <div class="testimonial-role">Marketing Consultant</div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote">
+                            I've tried every cafe in the area, and Banin's is unmatched. The cozy reading nooks are perfect for studying, and their matcha latte is the best I've ever had.
+                        </div>
+                        <div class="testimonial-author">Emily Chen</div>
+                        <div class="testimonial-role">University Student</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action Section -->
+        <section class="section text-center cta-section">
+            <div class="container">
+                <h2 class="cta-heading">Ready to Experience Banin's?</h2>
+                <p class="cta-message">
+                    Visit us today or place an order online. We can't wait to serve you!
+                </p>
+                <div class="cta-buttons">
+                    <a href="page5.html" class="button button-large">Find a Location</a>
+                    <a href="page3.html" class="button button-large button-accent">Order Online</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 Banin's Cafe. All rights reserved. | Handcrafted for an Aesthetic Experience</p>
+        <div class="footer-links">
+            <a href="#">Privacy Policy</a> |
+            <a href="#">Terms of Service</a> |
+            <a href="page8.html">Careers</a>
+        </div>
+    </footer>
+
+    <!-- Main JavaScript File -->
+    <script src="script.js"></script>
+</body>
+
+</html>

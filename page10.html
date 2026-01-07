@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Banin's Cafe - Get in Touch</title>
+    <!-- Link to the shared stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" href="online cafe.css">
+</head>
+
+<body>
+
+    <!-- Header & Navigation (Linked to all 10 pages) -->
+    <header class="header">
+        <a href="index.html" class="logo">Banin's Cafe</a>
+        <nav class="nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="page2.html">Menu</a></li>
+                <li><a href="page3.html">Order Online</a></li>
+                <li><a href="page4.html">About Us</a></li>
+                <li><a href="page5.html">Locations & Hours</a></li>
+                <li><a href="page6.html">Gallery</a></li>
+                <li><a href="page7.html">Catering</a></li>
+                <li><a href="page8.html">Careers</a></li>
+                <li><a href="page9.html">Gift Cards</a></li>
+                <!-- Note: 'active' class highlights the current page -->
+                <li><a href="page10.html" class="active">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <section class="section text-center">
+            <div class="container">
+                <h1>Contact the Banin's Team</h1>
+                <p class="page-intro-large">
+                    We are always happy to hear from you. For catering, careers, or general feedback, please use the
+                    form below or the direct information provided.
+                </p>
+            </div>
+        </section>
+
+        <!-- Contact Layout Section (Form and Info Side-by-Side) -->
+        <section class="container contact-grid">
+
+            <!-- 1. Contact Form -->
+            <div class="contact-form-side">
+                <h2 class="contact-heading">Send Us a Message</h2>
+                <form action="/submit_contact" method="POST" class="cafe-form">
+
+                    <div class="form-field">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" rows="6"
+                            placeholder="I have a question about..."></textarea>
+                    </div>
+
+                    <div class="form-submit text-center">
+                        <button type="submit" class="button">Submit Inquiry</button>
+                    </div>
+
+                </form>
+            </div>
+
+            <!-- 2. Contact Information and Map -->
+            <div class="contact-info-side">
+                <h2 class="contact-heading">Direct Information</h2>
+
+                <div class="info-block">
+                    <h3>General Inquiries</h3>
+                    <p>📧 Email: <a href="mailto:hello@baninscafe.com"
+                            class="contact-link">hello@baninscafe.com</a></p>
+                    <p>📞 Phone: (555) 123-4567</p>
+                </div>
+
+                <div class="info-block">
+                    <h3>Press & Media</h3>
+                    <p>📧 Email: <a href="mailto:press@baninscafe.com"
+                            class="contact-link">press@baninscafe.com</a></p>
+                </div>
+
+                <div class="info-block">
+                    <h3>Downtown Flagship</h3>
+                    <p>📍 Address: 123 Aesthetic Avenue, City Center, CA 90001</p>
+                    <p><a href="locations.html" class="contact-link-highlight">View Hours
+                            & Map Details</a></p>
+                </div>
+
+                <h2 class="contact-heading-spaced">Our Location</h2>
+                <!-- Placeholder for map visual -->
+                <div class="map-placeholder map-large">
+                    <img height="100%" width="100%"
+                        src="public/lhr.png" alt="">
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer (Linked to all 10 pages) -->
+    <footer class="footer">
+        <p>&copy; 2025 Banin's Cafe. All rights reserved. | Handcrafted for an Aesthetic Experience</p>
+        <div class="footer-links">
+            <a href="#">Privacy Policy</a> |
+            <a href="#">Terms of Service</a> |
+            <a href="contact.html">Careers</a>
+        </div>
+    </footer>
+    
+
+<script src="script.js"></script>
+</body>
+
+</html>

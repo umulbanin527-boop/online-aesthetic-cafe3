@@ -1,0 +1,1487 @@
+/* ------------------------------------------------------------------ */
+/* --- BANIN'S CAFE: Simplified & Compact Stylesheet (All 10 Pages) --- */
+/* ------------------------------------------------------------------ */
+
+/* 1. GLOBAL VARIABLES & BASE STYLES */
+:root {
+    --color-background: #FAF0E6;
+    /* Light Beige / Cream */
+    --color-text-primary: #3C2F2F;
+    /* Dark Espresso Brown */
+    --color-accent: #B4CD94;
+    /* Soft Sage Green (Navigation, Lines) */
+    --color-highlight: #E5B880;
+    /* Warm Caramel / Gold (Buttons, Titles) */
+    --font-heading: 'Georgia', serif;
+    --font-body: 'Helvetica Neue', Arial, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--color-text-primary);
+    background-color: var(--color-background);
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--font-heading);
+    color: var(--color-text-primary);
+    margin-bottom: 0.5em;
+}
+
+/* Base Layout */
+.section {
+    padding: 4rem 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 5%;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* Universal Buttons */
+.button {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: var(--color-highlight);
+    color: var(--color-background);
+    text-decoration: none;
+    border: 2px solid var(--color-highlight);
+    border-radius: 5px;
+    font-weight: 700;
+    transition: background-color 0.3s;
+}
+
+.button:hover {
+    background-color: var(--color-background);
+    color: var(--color-highlight);
+}
+
+/* Universal Footer */
+.footer {
+    background-color: var(--color-text-primary);
+    color: var(--color-background);
+    text-align: center;
+    padding: 2rem 5%;
+    margin-top: 5rem;
+}
+
+.footer a {
+    color: var(--color-accent);
+    text-decoration: none;
+}
+
+
+/* 2. NAVIGATION & HEADER (All Pages) */
+.header {
+    background-color: var(--color-background);
+    padding: 1.5rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(60, 47, 47, 0.1);
+}
+
+.logo {
+    font-family: var(--font-heading);
+    font-size: 2em;
+    color: var(--color-text-primary);
+    text-decoration: none;
+}
+
+.nav ul {
+    list-style: none;
+    display: flex;
+}
+
+.nav ul li {
+    margin-left: 25px;
+}
+
+.nav ul li a {
+    text-decoration: none;
+    color: var(--color-text-primary);
+    padding: 5px 0;
+    transition: color 0.3s;
+    text-transform: uppercase;
+}
+
+.nav ul li a:hover,
+.nav ul li a.active {
+    color: var(--color-accent);
+    border-bottom: 2px solid var(--color-accent);
+}
+
+
+/* 3. HOME PAGE (index.html) */
+.hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    background-size: cover;
+    position: relative;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(60, 47, 47, 0.4);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 10;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero h1 {
+    font-size: 4.5em;
+    color: var(--color-background);
+}
+
+.featured-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 3rem;
+}
+
+.feature-item {
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.feature-item img {
+    width: 100%;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.feature-item:hover img {
+    transform: scale(1.05);
+}
+
+.feature-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(60, 47, 47, 0.15);
+}
+
+.feature-item h3 {
+    margin-top: 1.5rem;
+    color: var(--color-text-primary);
+    font-size: 1.5rem;
+}
+
+.feature-item p {
+    color: #666;
+    line-height: 1.6;
+    margin: 1rem 0;
+}
+
+/* Enhanced Hero Section */
+.hero-buttons {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+}
+
+.hero-buttons .button {
+    padding: 1rem 2.5rem;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+.hero-buttons .button:hover {
+    transform: scale(1.05);
+}
+
+.button-secondary {
+    background-color: transparent;
+    border: 2px solid var(--color-background);
+    color: var(--color-background);
+}
+
+.button-secondary:hover {
+    background-color: var(--color-background);
+    color: var(--color-text-primary);
+}
+
+/* Stats Section */
+.stats-section {
+    background: linear-gradient(135deg, var(--color-accent) 0%, var(--color-highlight) 100%);
+    padding: 4rem 2rem;
+    margin: 4rem 0;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 3rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.stat-item {
+    text-align: center;
+    color: #fff;
+}
+
+.stat-number {
+    font-size: 3.5rem;
+    font-weight: 700;
+    font-family: var(--font-heading);
+    margin-bottom: 0.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.stat-label {
+    font-size: 1.1rem;
+    opacity: 0.95;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Testimonials Section */
+.testimonials-section {
+    background-color: #f8f4ef;
+    padding: 4rem 2rem;
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 3rem auto 0;
+}
+
+.testimonial-card {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(60, 47, 47, 0.1);
+    position: relative;
+    transition: transform 0.3s ease;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(60, 47, 47, 0.15);
+}
+
+.testimonial-quote {
+    font-size: 1.05rem;
+    color: #555;
+    line-height: 1.7;
+    font-style: italic;
+    margin-bottom: 1.5rem;
+}
+
+.testimonial-quote::before {
+    content: '"';
+    font-size: 3rem;
+    color: var(--color-accent);
+    position: absolute;
+    top: 1rem;
+    left: 1.5rem;
+    opacity: 0.3;
+}
+
+.testimonial-author {
+    font-weight: 600;
+    color: var(--color-text-primary);
+    font-size: 1.1rem;
+}
+
+.testimonial-role {
+    color: var(--color-highlight);
+    font-size: 0.9rem;
+    margin-top: 0.3rem;
+}
+
+/* Why Choose Us Section */
+.why-choose-section {
+    padding: 4rem 2rem;
+}
+
+.why-choose-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2.5rem;
+    max-width: 1200px;
+    margin: 3rem auto 0;
+}
+
+.why-choose-item {
+    text-align: center;
+    padding: 2rem;
+    transition: transform 0.3s ease;
+}
+
+.why-choose-item:hover {
+    transform: scale(1.05);
+}
+
+.why-choose-icon {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+.why-choose-item h3 {
+    color: var(--color-text-primary);
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+}
+
+.why-choose-item p {
+    color: #666;
+    line-height: 1.6;
+}
+
+
+/* 4. MENU PAGE (menu.html) */
+.menu-table {
+    width: 100%;
+    margin: 2rem auto;
+    border-collapse: collapse;
+    max-width: 900px;
+}
+
+.menu-table thead th {
+    background-color: var(--color-accent);
+    padding: 15px;
+    border-bottom: 3px solid var(--color-text-primary);
+    text-transform: uppercase;
+}
+
+.menu-table tbody td {
+    padding: 15px;
+    border-bottom: 1px solid rgba(60, 47, 47, 0.1);
+}
+
+.menu-table tbody tr:nth-child(even) {
+    background-color: #F8F4EF;
+}
+
+.menu-table tbody td:last-child {
+    font-weight: 700;
+    text-align: right;
+}
+
+/* Menu Grid Layout */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+    margin: 2rem auto;
+    max-width: 1200px;
+}
+
+.menu-item {
+    background-color: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(60, 47, 47, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(60, 47, 47, 0.15);
+}
+
+.menu-item-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-bottom: 3px solid var(--color-accent);
+}
+
+.menu-item-content {
+    padding: 1.5rem;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-item-title {
+    font-family: var(--font-heading);
+    font-size: 1.3rem;
+    color: var(--color-text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.menu-item-description {
+    font-size: 0.95rem;
+    color: #666;
+    margin-bottom: 1rem;
+    flex-grow: 1;
+    line-height: 1.5;
+}
+
+.menu-item-price {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--color-highlight);
+    text-align: right;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .menu-grid {
+        grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+        gap: 1.5rem;
+    }
+}
+
+
+/* 5. FORMS (order.html, careers.html, catering.html, contact.html) */
+.order-form-container,
+.contact-form-side {
+    max-width: 700px;
+    margin: 3rem auto;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.cafe-form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.form-field input,
+.form-field textarea,
+.form-field select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid rgba(60, 47, 47, 0.2);
+    border-radius: 5px;
+    font-size: 1em;
+    background-color: var(--color-background);
+}
+
+.item-selection {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 10px;
+}
+
+
+/* 6. LAYOUTS (ABOUT, CATERING, GIFT CARDS, LOCATION CARDS) */
+.two-column-layout,
+.contact-grid {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 2fr 1.5fr;
+}
+
+/* Overrides flex for contact specific grid */
+
+.column-half {
+    flex: 1;
+    min-width: 300px;
+}
+
+.about-image {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* All Card/Box Styles (Locations, Packages, Gift Cards) */
+.location-card,
+.package-card,
+.card-option {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    flex: 1;
+    min-width: 280px;
+    max-width: 350px;
+    text-align: center;
+}
+
+.location-grid,
+.package-grid,
+.gift-card-layout {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+
+/* 7. GALLERY PAGE (gallery.html) */
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.grid-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.gallery-photo {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.photo-caption {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: rgba(60, 47, 47, 0.75);
+    color: var(--color-background);
+    padding: 10px;
+    transform: translateY(100%);
+    transition: transform 0.3s;
+}
+
+.grid-item:hover .photo-caption {
+    transform: translateY(0);
+}
+
+
+/* 8. CAREERS & LOCATION INFO */
+.job-card {
+    background-color: #fff;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 12px;
+    border-left: 6px solid var(--color-highlight);
+    box-shadow: 0 4px 15px rgba(60, 47, 47, 0.1);
+    transition: all 0.3s ease;
+}
+
+.job-card:hover {
+    transform: translateX(10px);
+    box-shadow: 0 6px 25px rgba(60, 47, 47, 0.15);
+    border-left-color: var(--color-accent);
+}
+
+.job-title {
+    font-family: var(--font-heading);
+    font-size: 1.6rem;
+    color: var(--color-text-primary);
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+}
+
+.job-location {
+    color: var(--color-highlight);
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.job-location::before {
+    content: "📍";
+}
+
+.job-description {
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+}
+
+.job-card .button {
+    display: inline-block;
+    margin-top: 1rem;
+}
+
+/* Enhanced Package Cards */
+.package-card {
+    background: linear-gradient(135deg, #fff 0%, #faf8f5 100%);
+    padding: 2.5rem;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(60, 47, 47, 0.12);
+    border-top: 5px solid var(--color-accent);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.package-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100px;
+    height: 100px;
+    background: var(--color-accent);
+    opacity: 0.05;
+    border-radius: 50%;
+    transform: translate(30%, -30%);
+}
+
+.package-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 30px rgba(60, 47, 47, 0.18);
+}
+
+.package-card h3 {
+    font-size: 1.8rem;
+    color: var(--color-text-primary);
+    margin-bottom: 1rem;
+    position: relative;
+}
+
+.package-card .price {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--color-highlight);
+    margin: 1rem 0;
+    font-family: var(--font-heading);
+}
+
+.package-card ul {
+    text-align: left;
+    list-style: none;
+    padding: 0;
+    margin: 1.5rem 0;
+}
+
+.package-card ul li {
+    padding: 0.7rem 0;
+    border-bottom: 1px solid rgba(60, 47, 47, 0.08);
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-size: 0.95rem;
+}
+
+.package-card ul li:last-child {
+    border-bottom: none;
+}
+
+.package-card ul li span[role="img"] {
+    font-size: 1.3rem;
+}
+
+/* Perks Section */
+.perks-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin: 3rem 0;
+}
+
+.perk-item {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(60, 47, 47, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.perk-item:hover {
+    transform: scale(1.05);
+}
+
+.perk-item h3 {
+    color: var(--color-text-primary);
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.perk-item ul {
+    list-style: none;
+    padding: 0;
+}
+
+.perk-item ul li {
+    padding: 0.5rem 0;
+    color: #555;
+}
+
+/* Hero Section for Careers/Catering */
+.page-hero {
+    background: linear-gradient(135deg, var(--color-accent) 0%, var(--color-highlight) 100%);
+    padding: 5rem 2rem;
+    text-align: center;
+    margin-bottom: 3rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.page-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="2" fill="white" opacity="0.1"/></svg>');
+    background-size: 50px 50px;
+}
+
+.page-hero h1 {
+    color: #fff;
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    position: relative;
+    z-index: 1;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.page-hero p {
+    color: #fff;
+    font-size: 1.3rem;
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+    opacity: 0.95;
+}
+
+.job-title {
+    font-size: 1.6em;
+    font-weight: 700;
+}
+
+.job-location {
+    font-size: 1.1em;
+    color: var(--color-accent);
+}
+
+.map-placeholder {
+    width: 100%;
+    height: 200px;
+    background-color: #f0f0f0;
+    border: 1px solid var(--color-accent);
+    border-radius: 5px;
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.map-large {
+    height: 350px;
+    border: 2px solid var(--color-accent);
+}
+
+/* Contact page map */
+.hours-table {
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.hours-table td {
+    padding: 8px 0;
+}
+
+.info-block {
+    margin-bottom: 25px;
+    border-bottom: 1px dotted rgba(60, 47, 47, 0.1);
+}
+
+
+/* 9. MOBILE RESPONSIVENESS (Below 900px) */
+@media (max-width: 900px) {
+    .nav ul {
+        flex-direction: column;
+    }
+
+    .nav ul li {
+        margin: 5px 0;
+    }
+
+    .two-column-layout,
+    .contact-grid {
+        grid-template-columns: 1fr;
+        display: block;
+    }
+
+    .column-half {
+        margin-bottom: 20px;
+    }
+
+    .hero h1 {
+        font-size: 3em;
+    }
+}
+
+.hero-bg-chai {
+    background-image: url('public/chai.jpg');
+    background-position: center;
+}
+
+.hero h1.hero-title {
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
+}
+
+.hero-message {
+    color: var(--color-background);
+    font-size: 1.5em;
+    margin-bottom: 2rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.js-trigger-btn {
+    margin-top: 1rem;
+}
+
+/* Section headings and descriptions */
+.section-heading-large {
+    font-size: 2.5rem;
+    color: var(--color-text-primary);
+    margin-bottom: 1rem;
+}
+
+.section-heading-medium {
+    font-size: 2.2rem;
+    color: var(--color-text-primary);
+    margin-bottom: 1rem;
+}
+
+.section-description {
+    font-size: 1.2rem;
+    color: #666;
+    max-width: 600px;
+    margin: 0 auto 3rem;
+}
+
+.section-description-medium {
+    font-size: 1.1rem;
+    color: #666;
+    max-width: 700px;
+    margin: 0 auto 3rem;
+}
+
+.section-description-large {
+    font-size: 1.2em;
+    max-width: 800px;
+    margin: 0 auto 4rem;
+}
+
+.section-description-about {
+    font-size: 1.2em;
+    max-width: 700px;
+    margin: 0 auto 4rem;
+}
+
+/* Button variations */
+.button-outline {
+    background-color: transparent;
+    color: var(--color-highlight);
+    border: 2px solid var(--color-highlight);
+    margin-top: 15px;
+}
+
+.button-large {
+    padding: 1rem 2.5rem;
+    font-size: 1.1rem;
+}
+
+.button-accent {
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+    color: var(--color-text-primary);
+}
+
+/* CTA section */
+.cta-section {
+    background: linear-gradient(135deg, var(--color-background) 0%, #fff 100%);
+    padding: 5rem 2rem;
+}
+
+.cta-buttons {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.cta-heading {
+    font-size: 2.5rem;
+    color: var(--color-text-primary);
+    margin-bottom: 1.5rem;
+}
+
+.cta-description {
+    font-size: 1.2rem;
+    color: #666;
+    max-width: 600px;
+    margin: 0 auto 2.5rem;
+}
+
+/* Menu category spacing */
+.menu-category-spaced {
+    margin-bottom: 4rem;
+}
+
+.menu-description {
+    margin-bottom: 3rem;
+}
+
+.menu-order-link {
+    margin-top: 2rem;
+}
+
+/* About page styles */
+.highlight-heading {
+    color: var(--color-highlight);
+}
+
+.highlight-heading-margin {
+    color: var(--color-highlight);
+    margin-top: 30px;
+}
+
+.highlight-heading-bottom {
+    color: var(--color-highlight);
+    margin-bottom: 2rem;
+}
+
+.about-paragraph {
+    margin-bottom: 20px;
+}
+
+.button-see-more {
+    margin-top: 20px;
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+    color: var(--color-text-primary);
+}
+
+/* Package cards variations */
+.package-card-accent {
+    border-top-color: var(--color-accent);
+}
+
+.package-card-highlight {
+    border-top-color: var(--color-highlight);
+}
+
+.package-card-gold {
+    border-top-color: #E5B880;
+}
+
+.package-description {
+    color: #666;
+    margin-bottom: 1.5rem;
+}
+
+.package-button {
+    margin-top: 1.5rem;
+}
+
+/* Perk items with gradients */
+.perk-item-peach {
+    background: linear-gradient(135deg, #fff5e6 0%, #fff 100%);
+}
+
+.perk-item-green {
+    background: linear-gradient(135deg, #f0f8f0 0%, #fff 100%);
+}
+
+.perk-item-pink {
+    background: linear-gradient(135deg, #fff0f5 0%, #fff 100%);
+}
+
+.perk-description {
+    color: #666;
+}
+
+/* Perks grid spacing */
+.perks-grid-spaced {
+    margin-bottom: 5rem;
+}
+
+/* Why choose section gradient */
+.why-choose-bg {
+    background: linear-gradient(135deg, #f8f4ef 0%, #fff 100%);
+    padding: 4rem 0;
+}
+
+.why-choose-heading {
+    text-align: center;
+    font-size: 2.2rem;
+    color: var(--color-text-primary);
+    margin-bottom: 3rem;
+}
+
+/* Form sections */
+.form-container-medium {
+    max-width: 800px;
+}
+
+.form-container-small {
+    max-width: 700px;
+}
+
+.form-heading {
+    text-align: center;
+    color: var(--color-text-primary);
+    margin-bottom: 2rem;
+}
+
+.form-heading-large {
+    text-align: center;
+    color: var(--color-text-primary);
+    margin-bottom: 1rem;
+    font-size: 2.2rem;
+}
+
+.form-subheading {
+    text-align: center;
+    color: #666;
+    margin-bottom: 2.5rem;
+    font-size: 1.05rem;
+}
+
+.form-select-custom {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid rgba(60, 47, 47, 0.2);
+    border-radius: 5px;
+    font-size: 1em;
+    font-family: var(--font-body);
+    background-color: var(--color-background);
+}
+
+.two-column-gap {
+    gap: 20px;
+}
+
+/* Job listings */
+.job-listings-container {
+    text-align: left;
+    max-width: 900px;
+}
+
+/* Inquiry form section */
+.inquiry-form-section {
+    background-color: var(--color-background);
+    padding-top: 3rem;
+}
+
+/* Gift card styles */
+.gift-image-height {
+    height: 250px;
+}
+
+.gift-layout {
+    margin-top: 5rem;
+    text-align: left;
+}
+
+/* Contact page styles */
+.contact-link {
+    color: var(--color-accent);
+    text-decoration: none;
+}
+
+.contact-link-highlight {
+    color: var(--color-highlight);
+    text-decoration: none;
+}
+
+/* Page1 specific styles */
+.page1-heading {
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 3rem;
+}
+
+.page1-feature-grid {
+    display: flex;
+    gap: 30px;
+    text-align: center;
+}
+
+.page1-feature-title {
+    color: var(--color-highlight);
+}
+
+.page1-feature-img {
+    width: 100%;
+    height: auto;
+    margin-top: 15px;
+    border-radius: 8px;
+}
+
+.page1-feature-img-small {
+    width: 60%;
+    height: 50%;
+    margin-top: 15px;
+    border-radius: 8px;
+}
+
+.page1-cta-wrapper {
+    text-align: center;
+    margin-top: 4rem;
+}
+
+.page1-quote-section {
+    background-color: var(--color-accent);
+    padding: 5rem 0;
+    text-align: center;
+}
+
+.page1-quote-text {
+    font-family: var(--font-heading);
+    font-size: 2em;
+    color: var(--color-text-primary);
+    margin: 0;
+    font-style: italic;
+}
+
+.page1-quote-author {
+    margin-top: 15px;
+    color: var(--color-text-primary);
+}
+
+/* Gallery spacing */
+.gallery-cta-spacing {
+    margin-top: 4rem;
+}
+
+/* Order page */
+.order-description {
+    margin-bottom: 2rem;
+}
+
+/* Promo code styling for JavaScript dynamic content */
+.promo-code {
+    color: var(--color-highlight);
+    background: rgba(255,255,255,0.2);
+    padding: 0.3rem 0.8rem;
+    border-radius: 5px;
+}
+
+.button-highlight-bg {
+    background-color: var(--color-highlight) !important;
+}
+
+/* ============================================ */
+/* GIFT CARDS PAGE - Enhanced UI Styles */
+/* ============================================ */
+
+/* Gift Card Hero Section */
+.gift-card-hero {
+    background: linear-gradient(135deg, #f8f4ef 0%, #fff5e6 50%, #fff 100%);
+    padding: 5rem 2rem;
+    text-align: center;
+}
+
+.hero-subtitle {
+    font-size: 1.3rem;
+    color: #666;
+    max-width: 700px;
+    margin: 0 auto 2.5rem;
+    line-height: 1.8;
+}
+
+.hero-cta-group {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Gift Card Grid Layout */
+.gift-card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 3rem;
+    margin-top: 3rem;
+}
+
+.gift-card-option {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: 2px solid transparent;
+}
+
+.gift-card-option:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+.gift-card-featured {
+    border-color: var(--color-highlight);
+    position: relative;
+}
+
+.gift-card-featured::before {
+    content: "⭐ MOST POPULAR";
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: var(--color-highlight);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    z-index: 2;
+}
+
+.gift-card-image-wrapper {
+    background: linear-gradient(135deg, var(--color-accent) 0%, #d4e7b8 100%);
+    padding: 3rem;
+    text-align: center;
+    position: relative;
+}
+
+.featured-bg {
+    background: linear-gradient(135deg, var(--color-highlight) 0%, #f0d9a8 100%);
+}
+
+.gift-card-icon-large {
+    font-size: 5rem;
+    margin-bottom: 1rem;
+}
+
+.gift-card-badge {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.9);
+    color: var(--color-text-primary);
+    padding: 0.5rem 1.5rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.badge-gold {
+    background: linear-gradient(135deg, #ffd700, #ffed4e);
+    color: var(--color-text-primary);
+}
+
+.gift-card-content {
+    padding: 2rem;
+}
+
+.gift-card-content h3 {
+    color: var(--color-text-primary);
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+.gift-card-description {
+    color: #666;
+    font-size: 1.05rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+}
+
+.gift-card-features {
+    list-style: none;
+    margin: 1.5rem 0;
+    padding: 0;
+}
+
+.gift-card-features li {
+    padding: 0.6rem 0;
+    color: #555;
+    font-size: 0.95rem;
+}
+
+.gift-card-amounts {
+    display: flex;
+    gap: 0.8rem;
+    flex-wrap: wrap;
+    margin: 1.5rem 0;
+}
+
+.amount-tag {
+    background: var(--color-background);
+    border: 2px solid var(--color-accent);
+    color: var(--color-text-primary);
+    padding: 0.5rem 1.2rem;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.amount-tag:hover {
+    background: var(--color-accent);
+    transform: scale(1.05);
+}
+
+.amount-tag-active {
+    background: var(--color-highlight);
+    border-color: var(--color-highlight);
+    color: white;
+}
+
+/* Features Section */
+.gift-card-features-section {
+    background: linear-gradient(135deg, #f8f4ef 0%, #fff 100%);
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.feature-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.feature-card h3 {
+    color: var(--color-highlight);
+    margin-bottom: 0.8rem;
+    font-size: 1.3rem;
+}
+
+.feature-card p {
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* Balance Check Form */
+.balance-check-form {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    max-width: 600px;
+    margin: 2rem auto;
+}
+
+/* How It Works Section */
+.how-it-works-section {
+    background: var(--color-background);
+}
+
+.gift-card-showcase-image {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.steps-list {
+    margin: 2rem 0;
+}
+
+.step-item {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+    align-items: flex-start;
+}
+
+.step-number {
+    background: var(--color-accent);
+    color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+.button.button-large {
+    margin-top: 15px;
+}
+.step-content h4 {
+    color: var(--color-highlight);
+    margin-bottom: 0.5rem;
+    font-size: 1.2rem;
+}
+
+.step-content p {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Form Note */
+.form-note {
+    margin-top: 1rem;
+    color: #999;
+    font-size: 0.9rem;
+}
+
+/* Responsive Design for Gift Cards */
+@media (max-width: 768px) {
+    .gift-card-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .hero-cta-group {
+        flex-direction: column;
+    }
+    
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+}

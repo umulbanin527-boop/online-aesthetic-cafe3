@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Online | Banin's Cafe</title>
+    <link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" href="online cafe.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">Banin's Cafe</a>
+        <nav class="nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="page2.html">Menu</a></li>
+                <li><a href="page3.html" class="active">Order Online</a></li>
+                <li><a href="page4.html">About Us</a></li>
+                <li><a href="page5.html">Locations & Hours</a></li>
+                <li><a href="page6.html">Gallery</a></li>
+                <li><a href="page7.html">Catering</a></li>
+                <li><a href="page8.html">Careers</a></li>
+                <li><a href="page9.html">Gift Cards</a></li>
+                <li><a href="page10.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="section">
+        <div class="container text-center">
+            <h1>Place Your Order Ahead</h1>
+            <p class="page-intro">Quickly grab your aesthetic favorites for pickup at our main location.</p>
+        </div>
+
+        <div class="container order-form-container">
+            <form action="/submit_order" method="POST" class="cafe-form">
+
+                <div class="form-group">
+                    <h2>Your Details</h2>
+
+                    <div class="form-field">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="time">Desired Pickup Time</label>
+                        <input type="time" id="time" name="time" value="17:00" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <h2>Select Your Aesthetic Drinks</h2>
+                    <p class="form-note">Select quantity for each item.</p>
+
+                    <div class="menu-item-selection">
+                        <div class="item-selection">
+                            <label for="rose-latte">Rosewater Cloud Latte ($6.50)</label>
+                            <input type="number" id="rose-latte" name="rose-latte" value="0" min="0" max="10">
+                        </div>
+                        <div class="item-selection">
+                            <label for="iced-matcha">Iced Lavender Matcha ($7.00)</label>
+                            <input type="number" id="iced-matcha" name="iced-matcha" value="0" min="0" max="10">
+                        </div>
+                        <div class="item-selection">
+                            <label for="almond-croissant">Artisan Almond Croissant ($4.50)</label>
+                            <input type="number" id="almond-croissant" name="almond-croissant" value="0" min="0"
+                                max="10">
+                        </div>
+                        <div class="item-selection">
+                            <label for="americano">Classic Americano ($3.50)</label>
+                            <input type="number" id="americano" name="americano" value="0" min="0" max="10">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <h2>Special Requests</h2>
+                    <div class="form-field">
+                        <label for="notes">Notes (e.g., decaf, extra foam, no ice)</label>
+                        <textarea id="notes" name="notes" rows="3"></textarea>
+                    </div>
+                </div>
+
+                <div class="form-submit text-center">
+                    <button type="submit" class="button">Confirm & Pay at Pickup</button>
+                    <p class="form-note">We accept all major cards upon collection.</p>
+                </div>
+
+            </form>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Banin's Cafe. All rights reserved. | Handcrafted for an Aesthetic Experience</p>
+        <div class="footer-links">
+            <a href="#">Privacy Policy</a> |
+            <a href="#">Terms of Service</a> |
+            <a href="contact.html">Careers</a>
+        </div>
+    </footer>
+    
+
+<script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers | Banin's Cafe - Join Our Aesthetic Team</title>
+    <!-- Link to the shared stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" href="online cafe.css">
+</head>
+
+<body>
+
+    <!-- Header & Navigation (Linked to all 10 pages) -->
+    <header class="header">
+        <a href="index.html" class="logo">Banin's Cafe</a>
+        <nav class="nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="page2.html">Menu</a></li>
+                <li><a href="page3.html">Order Online</a></li>
+                <li><a href="page4.html">About Us</a></li>
+                <li><a href="page5.html">Locations & Hours</a></li>
+                <li><a href="page6.html">Gallery</a></li>
+                <li><a href="page7.html">Catering</a></li>
+                <!-- Note: 'active' class highlights the current page -->
+                <li><a href="page8.html" class="active">Careers</a></li>
+                <li><a href="page9.html">Gift Cards</a></li>
+                <li><a href="page10.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="page-hero">
+            <h1>Join the Banin's Team</h1>
+            <p>
+                We are looking for passionate individuals who love great coffee, beautiful design, and creating
+                welcoming experiences. Start your journey with us!
+            </p>
+        </section>
+
+        <section class="section text-center">
+            <div class="container">
+                <h2 class="section-heading-large">Why Work With Us?</h2>
+                <p class="section-description-medium">
+                    At Banin's Cafe, we believe in creating an environment where creativity thrives and team members feel valued.
+                </p>
+            </div>
+
+            <!-- Perks & Culture Section -->
+            <div class="container perks-grid perks-grid-spaced">
+                <div class="perk-item perk-item-peach">
+                    <h3>☕ Aesthetic Perks</h3>
+                    <ul>
+                        <li>Free coffee and shift meals</li>
+                        <li>Flexible scheduling options</li>
+                        <li>Opportunities for professional growth</li>
+                        <li>Employee discounts on all items</li>
+                        <li>Health & wellness benefits</li>
+                    </ul>
+                </div>
+                <div class="perk-item perk-item-green">
+                    <h3>🤝 Our Culture</h3>
+                    <ul>
+                        <li>Collaborative, supportive team</li>
+                        <li>Encouraging creative expression</li>
+                        <li>Commitment to sustainability</li>
+                        <li>Regular team building events</li>
+                        <li>Inclusive and diverse workplace</li>
+                    </ul>
+                </div>
+                <div class="perk-item perk-item-pink">
+                    <h3>📈 Growth & Development</h3>
+                    <ul>
+                        <li>Professional barista training</li>
+                        <li>Leadership development programs</li>
+                        <li>Career advancement opportunities</li>
+                        <li>Skill workshops and certifications</li>
+                        <li>Mentorship programs</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Job Listings Section -->
+            <div class="container job-listings-container">
+                <h2 class="section-heading-large">
+                    🌟 Current Openings
+                </h2>
+
+                <!-- Job Listing 1: Barista -->
+                <div class="job-card">
+                    <div class="job-title">☕ Aesthetic Barista (Full-Time/Part-Time)</div>
+                    <div class="job-location">Downtown Flagship | University Kiosk</div>
+                    <p class="job-description">The heart of our operation. Responsible for crafting high-quality
+                        espresso beverages, maintaining the cafe's aesthetic presentation, and providing friendly
+                        customer service. Perfect for coffee enthusiasts who love latte art and customer interaction.</p>
+                    <a href="#application-form" class="button">Apply for Barista Position</a>
+                </div>
+
+                <!-- Job Listing 2: Lead Baker -->
+                <div class="job-card">
+                    <div class="job-title">🥐 Artisan Lead Baker</div>
+                    <div class="job-location">Central Kitchen (Requires early mornings)</div>
+                    <p class="job-description">Seeking an experienced baker to manage the daily production of our
+                        signature pastries, including croissants, madeleines, and seasonal loaf cakes, ensuring
+                        consistent quality and presentation. Must have passion for baking and attention to detail.</p>
+                    <a href="#application-form" class="button">Apply for Baker Position</a>
+                </div>
+
+                <!-- Job Listing 3: Shift Supervisor -->
+                <div class="job-card">
+                    <div class="job-title">👔 Shift Supervisor</div>
+                    <div class="job-location">Downtown Flagship</div>
+                    <p class="job-description">Oversee daily operations, manage staff, handle cash reconciliation, and
+                        ensure the cafe environment adheres to our brand standards and efficiency goals. Leadership
+                        experience required, with a passion for mentoring team members.</p>
+                    <a href="#application-form" class="button">Apply for Supervisor Position</a>
+                </div>
+
+                <!-- Job Listing 4: Additional Opening -->
+                <div class="job-card">
+                    <div class="job-title">✨ General Application</div>
+                    <div class="job-location">All Locations</div>
+                    <p class="job-description">Don't see the perfect role? We're always looking for talented,
+                        passionate individuals to join our team. Submit a general application and we'll keep you
+                        in mind for future opportunities.</p>
+                    <a href="#application-form" class="button">Submit General Application</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Application Form Section -->
+        <section class="section" id="application-form">
+            <div class="container form-container-small">
+                <h2 class="section-heading-medium">Quick Application
+                </h2>
+
+                <form action="/submit_application" method="POST" class="cafe-form">
+
+                    <div class="form-group">
+                        <div class="form-field">
+                            <label for="position">Applying For Position</label>
+                            <select id="position" name="position" required class="form-select">
+                                <option value="" disabled selected>Select an Opening</option>
+                                <option value="barista">Aesthetic Barista</option>
+                                <option value="baker">Artisan Lead Baker</option>
+                                <option value="supervisor">Shift Supervisor</option>
+                                <option value="other">Other/General Interest</option>
+                            </select>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="applicant-name">Full Name</label>
+                            <input type="text" id="applicant-name" name="applicant-name" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="applicant-email">Email Address</label>
+                            <input type="email" id="applicant-email" name="applicant-email" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="experience">Relevant Experience (Brief Summary)</label>
+                            <textarea id="experience" name="experience" rows="4"
+                                placeholder="e.g., 2 years in coffee, experience with latte art, proficient in baking."></textarea>
+                        </div>
+                    </div>
+
+                    <div class="form-submit text-center">
+                        <button type="submit" class="button">Submit Application</button>
+                    </div>
+
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer (Linked to all 10 pages) -->
+    <footer class="footer">
+        <p>&copy; 2025 Banin's Cafe. All rights reserved. | Handcrafted for an Aesthetic Experience</p>
+        <div class="footer-links">
+            <a href="#">Privacy Policy</a> |
+            <a href="#">Terms of Service</a> |
+            <a href="contact.html">Careers</a>
+        </div>
+    </footer>
+
+
+<script src="script.js"></script>
+</body>
+
+</html>
